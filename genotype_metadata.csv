@@ -1,0 +1,11 @@
+code,genotype,type,maturity_d
+G1,CSH 13,Hybrid,112
+G2,CSH 14,Hybrid,95
+G3,CSH 16,Hybrid,110
+G4,CSH 25,Hybrid,108
+G5,CSH 30,Hybrid,104
+G6,CSV 15,OPV,112
+G7,CSV 20,OPV,108
+G8,CSV 23,OPV,112
+G9,CSV 27,OPV,118
+G10,SPV 462,OPV,114

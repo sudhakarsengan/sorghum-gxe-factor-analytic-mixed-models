@@ -1,0 +1,13 @@
+env,location,year,lat,lon,alt,soil,rain,tmax,tmin,flower_rain,gdd,spei3,ph,soc,tn,label
+E1,Hyderabad,2022,17.32,78.4,545,Clayey Vertisol,812,30.6,22.4,124,1495,0.42,7.7,0.58,0.82,Hyd22
+E2,Hyderabad,2023,17.32,78.4,545,Clayey Vertisol,682,31.3,22.7,82,1568,-0.48,7.7,0.58,0.82,Hyd23
+E3,Hyderabad,2024,17.32,78.4,545,Clayey Vertisol,745,30.9,22.5,108,1523,0.08,7.7,0.58,0.82,Hyd24
+E4,Akola,2022,20.7,77.03,307,Medium deep Vertisol,776,31.4,23.0,112,1605,0.18,7.8,0.53,0.76,Ako22
+E5,Akola,2023,20.7,77.03,307,Medium deep Vertisol,635,32.0,23.4,71,1668,-0.72,7.8,0.53,0.76,Ako23
+E6,Akola,2024,20.7,77.03,307,Medium deep Vertisol,701,31.7,23.1,96,1628,-0.12,7.8,0.53,0.76,Ako24
+E7,Parbhani,2022,19.27,76.77,409,Deep black Vertisol,847,31.2,23.2,138,1590,0.55,8.0,0.61,0.91,Par22
+E8,Parbhani,2023,19.27,76.77,409,Deep black Vertisol,702,31.8,23.5,88,1652,-0.38,8.0,0.61,0.91,Par23
+E9,Parbhani,2024,19.27,76.77,409,Deep black Vertisol,763,31.4,23.3,121,1613,0.22,8.0,0.61,0.91,Par24
+E10,Udaipur,2022,24.58,73.68,598,Sandy clay loam,645,29.8,21.5,76,1438,-0.62,7.2,0.49,0.64,Uda22
+E11,Udaipur,2023,24.58,73.68,598,Sandy clay loam,592,30.2,21.8,59,1479,-1.05,7.2,0.49,0.64,Uda23
+E12,Udaipur,2024,24.58,73.68,598,Sandy clay loam,668,29.9,21.6,84,1452,-0.35,7.2,0.49,0.64,Uda24
